@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class ProyectilPlayer : MonoBehaviour
@@ -22,5 +21,16 @@ public class ProyectilPlayer : MonoBehaviour
         // Destruimos el proyectil después del tiempo indicado
         Destroy(gameObject, tiempoVida);
     }
+<<<<<<< HEAD
+        private void OnCollisionEnter2D(Collision2D collision)
+    {
+    if (collision.gameObject.CompareTag("Limite") == true)
+        {
+            Destroy(gameObject);
+        }
+    }    
+=======
+
+>>>>>>> 2814ef38a6f99a55d16eb4beffd87bf689dc5f8e
 }
 

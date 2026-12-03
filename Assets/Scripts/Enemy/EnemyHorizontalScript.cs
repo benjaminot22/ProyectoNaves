@@ -1,16 +1,11 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EnemyHorizontalScript : MonoBehaviour
 {
     public float velocidad = 2f;
     private int direccion = -1;
-    public GameObject GameOver;
-
-    private void Start()
-    {
-        Time.timeScale = 1f;
-        GameOver.SetActive(false);
-    }
+   
 
     void Update()
     {
@@ -38,12 +33,13 @@ public class EnemyHorizontalScript : MonoBehaviour
         }
         else
         {
-            Time.timeScale = 0f;
-            GameOver.SetActive (true);
+            SceneManager.LoadScene("GameOver");
         }
 
-
-
+        if (collision.gameObject.CompareTag("Bullet") == true)
+        {
+            Destroy(gameObject);
+        }
 
     }
 }
