@@ -903,6 +903,7 @@ MonoBehaviour:
   prefabsToSpawn:
   - {fileID: 6463822351792788239, guid: 5fafef41f7a64964ba36b8b0b1cb04dc, type: 3}
   - {fileID: 4669677644320949672, guid: 1bc1e07639a350c41af584c904205a0b, type: 3}
+  - {fileID: 1688080165792773774, guid: 2d1e60b7a8c49bf4183deb4c60155afb, type: 3}
   - {fileID: 601877429833938761, guid: a629e35299e326747b512a3907fbe8c8, type: 3}
   spawnInterval: 1.5
   minX: -6

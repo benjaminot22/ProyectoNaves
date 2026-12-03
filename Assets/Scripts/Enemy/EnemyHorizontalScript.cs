@@ -36,5 +36,10 @@ public class EnemyHorizontalScript : MonoBehaviour
             SceneManager.LoadScene("GameOver");
         }
 
+        if (collision.gameObject.CompareTag("Bullet") == true)
+        {
+            Destroy(gameObject);
+        }
+
     }
 }

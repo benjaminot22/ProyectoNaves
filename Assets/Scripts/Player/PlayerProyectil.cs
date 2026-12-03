@@ -22,5 +22,6 @@ public class ProyectilPlayer : MonoBehaviour
         // Destruimos el proyectil después del tiempo indicado
         Destroy(gameObject, tiempoVida);
     }
+
 }
 
