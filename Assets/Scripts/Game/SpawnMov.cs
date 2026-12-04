@@ -7,7 +7,7 @@ public class SpawnMov : MonoBehaviour
     public Vector2 moveDirection = Vector2.down;
 
     [Header("Límite de Destrucción")]
-    public float destroyLimitY = -6f;  
+    public float destroyLimitY = -10f;  
 
     void Update()
     {

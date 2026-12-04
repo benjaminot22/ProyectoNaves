@@ -5,7 +5,8 @@ public class EnemyHorizontalScript : MonoBehaviour
 {
     public float velocidad = 2f;
     private int direccion = -1;
-   
+
+    public int valororbe = 50;
 
     void Update()
     {
@@ -38,6 +39,7 @@ public class EnemyHorizontalScript : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Bullet") == true)
         {
+            GameManager.instance.SumarOrbe(valororbe);
             Destroy(gameObject);
         }
 

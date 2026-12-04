@@ -7,11 +7,17 @@ public class OrbeScript : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-         
+
             GameManager.instance.SumarOrbe(valororbe);
 
             Destroy(gameObject);
         }
+
+        if (collision.CompareTag("Limite"))
+        {
+            Destroy(gameObject);
+        }
     }
+
 
 }

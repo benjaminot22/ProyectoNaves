@@ -81,7 +81,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 5904855d98db8c2489270fa794f328b0, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.92941177, b: 0.46666667, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -149,6 +149,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95f149b9ab0222943b7c8d392b0d517a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  valororbe: 150
 --- !u!50 &4259615281298573702
 Rigidbody2D:
   serializedVersion: 5
